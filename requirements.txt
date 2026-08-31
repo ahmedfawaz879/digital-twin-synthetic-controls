@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+torch
+ucimlrepo
+lifelines
+scikit-learn
